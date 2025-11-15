@@ -1,0 +1,205 @@
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    width: 85%;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.coins {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.wrapper {
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 350px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.des {
+    width: 250px;
+}
+
+body {
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1a1a6c;
+}
+
+.logo img {
+    width: 30px;
+    margin-right: 10px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 300px;
+    margin-right: 10px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #1a1a6c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.history {
+    color: #e84c0e;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.products {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* === RESPONSIV AIYLANMAGAN QISIM — TO‘G‘RILANDI === */
+.product {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: 300ms all ease;
+}
+
+.product:hover {
+    background-color: rgb(237, 154, 60);
+    color: #fff;
+    border-radius: 10px;
+}
+
+img {
+    width: 100%;
+    max-width: 120px; /* nisbat buzilmaydi */
+    height: auto; /* aspect ratio saqlanadi */
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.product p {
+    margin-bottom: 4px;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* ============================
+     RESPONSIVE VERSION  
+=============================== */
+
+/* Planshet */
+@media (max-width: 1024px) {
+    .product {
+        width: 45%;
+    }
+
+    .search-box input {
+        width: 250px;
+    }
+}
+
+/* Kichik planshet / telefon */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-box {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .product {
+        width: 80%;
+    }
+}
+
+/* Telefon uchun */
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .product {
+        width: 100%;
+        padding: 15px;
+    }
+
+    img {
+        max-width: 100px;
+    }
+
+    .search-box input {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
